@@ -7,7 +7,7 @@ The student supplied their name, major, KBTU year 3 semester 5, former Lyceum 11
 | Hobbies and career goals | public; student supplied | student |
 | Selected subjects | public summary | curriculum, p. 3; student coursework |
 | Projects and GitHub links | public after review | student-supplied prior project links |
-| Portrait | public candidate; review before publication | student-supplied photo, cropped to remove background passer-by; no EXIF |
+| Portrait | public candidate; review before publication | student-supplied photo, square crop centered on the portrait; background passer-by blurred; no EXIF |
 | Journal | public after review | AI-drafted original educational text |
 | Formal awards and club membership | omitted | no evidence provided |
 | Student ID, schedule, group | submission metadata only | student / course |

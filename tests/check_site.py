@@ -89,6 +89,16 @@ with sync_playwright() as p:
   from PIL import Image
   im=Image.open(ROOT/'src/assets/portrait.webp');assert not im.getexif();assert (ROOT/'src/assets/portrait.webp').stat().st_size<200000;return f'Portrait metadata stripped; {int((ROOT/"src/assets/portrait.webp").stat().st_size/1024)} KiB'
  test('T-25','AC-06','privacy','Inspect shipped portrait','No EXIF; optimized asset',privacyasset)
+ def portrait_geometry():
+  for width in (1440, 800, 375):
+   page.set_viewport_size({'width':width,'height':900});load(page)
+   frame=page.locator('.portrait-frame');img=frame.locator('img');f=frame.bounding_box();i=img.bounding_box()
+   assert abs(i['width']-i['height'])<1,(width,i)
+   margins=[i['x']-f['x'],i['y']-f['y'],f['x']+f['width']-i['x']-i['width'],f['y']+f['height']-i['y']-i['height']]
+   assert max(margins)-min(margins)<1,(width,margins)
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+  return 'Square portrait and equal frame padding at 1440, 800 and 375 px'
+ test('T-26','AC-04','responsive','Measure portrait geometry at three widths','Square portrait, equal frame margins',portrait_geometry)
  # Dedicated fresh screenshots.
  page=browser.new_page(viewport={'width':1440,'height':900});load(page);lang('en');page.evaluate('setTheme("light")');page.evaluate('scrollTo(0,0)');page.screenshot(path=str(E/'desktop.png'));page.evaluate('setTheme("dark")');page.screenshot(path=str(E/'desktop-dark.png'));page.set_viewport_size({'width':375,'height':812});lang('kk');page.evaluate('scrollTo(0,0)');page.screenshot(path=str(E/'mobile-kk.png'));browser.close()
 with (ROOT/'docs/tests.csv').open('w',newline='',encoding='utf-8') as f:

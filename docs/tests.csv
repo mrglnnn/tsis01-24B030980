@@ -23,4 +23,5 @@ T-21,AC-10,filter,Select each category,Correct cards and count,"Backend 1, engin
 T-22,AC-10,details,Expand first project; switch language,Expanded localized case study,Case study expands and remains open after language switch,PASS,2026-12-01,docs/evidence/t-22.png,
 T-23,AC-04,responsive,"375px dark mode, all languages",No horizontal scroll,Dark mode: no horizontal overflow in all three languages,PASS,2026-12-01,docs/evidence/t-23.png,
 T-24,AC-11,failure,Simulate denied localStorage,Controls still work,Language and theme work when storage access throws,PASS,2026-12-01,docs/evidence/t-24.png,
-T-25,AC-06,privacy,Inspect shipped portrait,No EXIF; optimized asset,Portrait metadata stripped; 82 KiB,PASS,2026-12-01,docs/evidence/t-25.png,
+T-25,AC-06,privacy,Inspect shipped portrait,No EXIF; optimized asset,Portrait metadata stripped; 121 KiB,PASS,2026-12-01,docs/evidence/t-25.png,
+T-26,AC-04,responsive,Measure portrait geometry at three widths,"Square portrait, equal frame margins","Square portrait and equal frame padding at 1440, 800 and 375 px",PASS,2026-12-01,docs/evidence/t-26.png,
