@@ -1,15 +1,2 @@
-# TSIS #01 personal website
-
-## Student
-
-## Links
-
-## Scope
-
-## How to run
-
-## Repository map
-
-
-> This repository is public. Never commit passwords, tokens, test logins or private data.
-> Every hosting platform and public URL used in this project must work over HTTPS.
+# Aman Margulan | TSIS 01 portfolio
+Local draft based on the instructor template. Three-language static portfolio; no authentication, database, contact form or tracking. Launch locally: `python3 -m http.server 8000 --directory src`, then open `http://localhost:8000`. Or open src/index.html directly. For automated browser checks: install Python Playwright and Chromium, then `python3 tests/check_site.py` (see tests file). Upload the contents of src only to InfinityFree htdocs. Review docs/requirements.csv for AC-01 to AC-08. No final tag until actual launch and verification. Use HTTPS for public URLs. See docs/06_deployment.md and docs/08_checkpoints.md for pending evidence.

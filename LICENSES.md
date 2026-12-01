@@ -1,4 +1,2 @@
-# Sources and licenses
-
-| Item | Source | Owner | License |
-| --- | --- | --- | --- |
+# License and provenance
+Original HTML, CSS, JS and typographic graphics created with ChatGPT assistance for this coursework; student retains responsibility for submitted work. No external photos, fonts, icons, libraries or copied site templates used. Course repository skeleton: instructor-provided TSIS template; used as required for coursework, no separate license supplied. GitHub links reference existing student repositories; no third-party source is copied. Chromium and Playwright are development/testing tools, not shipped in src.

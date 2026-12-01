@@ -1,0 +1,11 @@
+sequenceDiagram
+ actor Visitor
+ participant UI as Portfolio UI
+ participant I18n as Language controller
+ participant Data as Content dictionary
+ Visitor->>UI: Select KK / RU / EN
+ UI->>I18n: setLanguage(code)
+ I18n->>Data: Read translated keys
+ Data-->>I18n: Localized strings
+ I18n->>UI: Update text, title, lang, selected button
+ UI-->>Visitor: Same section in chosen language
