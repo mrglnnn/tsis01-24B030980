@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
+  "student_id": "24B030980",
+  "full_name": "Aman Margulan",
   "group": "",
   "site_url": "https://",
   "repo_url": "https://github.com/",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "ChatGPT (GPT-6.2; local AI-assisted generation)",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,12 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Draft: group and personal education details unconfirmed",
+    "InfinityFree HTTPS deployment and remote links unverified",
+    "Human usability test and teacher checkpoints pending",
+    "Six complete genuine AI exchange transcripts pending",
+    "Only Chromium local inline-source checks; translation and public content require student review",
+    "Public repository and final v1.0 tag not yet created"
+  ]
 }

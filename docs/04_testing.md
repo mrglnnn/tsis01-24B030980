@@ -1,10 +1,8 @@
-# Testing, security and quality
+# T6 — Testing, security and quality
+On 2026-12-01, Chromium 144.0.7559.96 with Playwright executed the exact local HTML, CSS and JS through an inline-source harness. Direct file and HTTP navigation were blocked by the environment; this is not hosted evidence. Local static assets exist; their hosted loading has not been tested. See tests.csv, evidence/local-test-log.txt and the T-01–T-17 screenshots. All 17 executed checks passed. T-18 is recorded FAIL solely because the mandatory hosted test was not executed; no hosted failure was observed. Every acceptance criterion appears in tests.csv.
 
-## Automated checks
+Initial harness failures T-09, T-12 and T-16 were caused by repeated document.write without resetting the JS global environment. Reset to about:blank before each load, then rerun; all three pass. Also added privacy navigation and disabled language controls until the JS controller initializes. Re-tested. See evidence/test-harness-initial.txt and local-test-log.txt.
 
-## Manual user testing
+Security: no form or auth, no secret keys, no external scripts, no analytics. Translation uses textContent; unknown language codes are rejected. All external hrefs use HTTPS. SAST: inspected source and URL schemes; DAST: safe local browser checks T-13 and T-15; SCA: no shipped third-party dependencies. Dev tools are Playwright and Chromium; no vulnerability database scan claimed. Browser compatibility is verified in Chromium only; Safari/Firefox and actual hosted links/assets remain unverified. Human testing with another person is mandatory and pending; no human participant or result fabricated.
 
-## Defects and corrections
-
-## HTTPS, input validation, secrets, authentication, failure handling, backup
-
+Manual user test checklist: ask one other person to navigate, switch all three languages, read a project, use keyboard/mobile, follow contact and describe any difficulty. Record date, anonymous participant label, expected and actual, defect and correction. Do not include private information or names without permission.

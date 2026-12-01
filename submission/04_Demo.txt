@@ -1,4 +1,4 @@
 URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Commit: v1.0 (planned; not tagged)
+Test credentials: not required
+Known limitations: no hosted URL or launch evidence yet; local Chromium tests only; biography, translations, student approval, human testing, checkpoints and AI exchange transcripts pending.
