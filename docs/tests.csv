@@ -1,1 +1,19 @@
 test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,Click KK,All essential KK strings; html lang kk,"kk: translated keys, heading, metadata and selection match",PASS,2026-12-01,docs/evidence/t-01.png,
+T-02,AC-01,language,Click RU,All essential RU strings; html lang ru,"ru: translated keys, heading, metadata and selection match",PASS,2026-12-01,docs/evidence/t-02.png,
+T-03,AC-01,language,Click EN,All essential EN strings; html lang en,"en: translated keys, heading, metadata and selection match",PASS,2026-12-01,docs/evidence/t-03.png,
+T-04,AC-02,navigation,Activate internal links and count sections,All eight sections; all targets resolve,All internal anchors resolve; visible navigation links activated,PASS,2026-12-01,docs/evidence/t-04.png,Added privacy to header navigation
+T-05,AC-03,content,Inspect subjects and project links,Descriptions and GitHub links present,"2 project cards, 4 learning topics, expected HTTPS project URLs",PASS,2026-12-01,docs/evidence/t-05.png,
+T-06,AC-04,responsive,Open at 375 px; choose en,No horizontal scroll,en: width 375 px; no horizontal overflow,PASS,2026-12-01,docs/evidence/t-06.png,
+T-07,AC-04,responsive,Open at 375 px; choose ru,No horizontal scroll,ru: width 375 px; no horizontal overflow,PASS,2026-12-01,docs/evidence/t-07.png,
+T-08,AC-04,responsive,Open at 375 px; choose kk,No horizontal scroll,kk: width 375 px; no horizontal overflow,PASS,2026-12-01,docs/evidence/t-08.png,
+T-09,AC-05,accessibility,Tab from skip link to KK; press Enter,Visible keyboard focus and language changed,Tab focus and Enter language switching work,PASS,2026-12-01,docs/evidence/t-09.png,
+T-10,AC-06,privacy,"Inspect contact, privacy and rendered page",Professional contact; no private identifier,GitHub contact and privacy statement; no student ID in rendered text,PASS,2026-12-01,docs/evidence/t-10.png,
+T-11,AC-07,failure,Disable scripts; open page,"English fallback, contact and disabled language controls",English fallback and contact visible; language controls disabled without JavaScript,PASS,2026-12-01,docs/evidence/t-11.png,Disable language buttons until controller initializes
+T-12,,runtime,Load exact local source via inline harness and inspect errors,"Essential local files load, no errors","HTML, CSS and JS executed via inline local-source harness; no JavaScript exceptions",PASS,2026-12-01,docs/evidence/t-12.png,
+T-13,,security,Call controller with HTML-like unknown language,"Rejected, document unchanged",Unknown language rejected; no markup injected,PASS,2026-12-01,docs/evidence/t-13.png,
+T-14,,accessibility,Inspect semantic markup and metadata,Required markup present,"UTF-8, viewport, landmarks and image-alt rule satisfied (no images)",PASS,2026-12-01,docs/evidence/t-14.png,
+T-15,,security,Inspect link schemes and forms,No insecure links; no form,All external hrefs HTTPS; no form by design; remote availability not tested,PASS,2026-12-01,docs/evidence/t-15.png,
+T-16,AC-01,repeat,Switch KK/RU/EN/KK/EN,Correct state without duplicated sections,"Five repeated switches, stable sections",PASS,2026-12-01,docs/evidence/t-16.png,
+T-17,,translation,Compare translation dictionary keys,Complete keys in all 3 languages,Every dictionary key exists and is nonempty; linguistic review pending,PASS,2026-12-01,docs/evidence/t-17.png,
+T-18,AC-08,deployment,Open hosted HTTPS URL in three languages,Hosted site and assets verified,Not executed: no InfinityFree HTTPS URL supplied,FAIL,2026-12-01,,

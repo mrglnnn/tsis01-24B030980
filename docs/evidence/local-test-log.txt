@@ -1,0 +1,20 @@
+Chromium 144.0.7559.96
+T-01 PASS kk: translated keys, heading, metadata and selection match
+T-02 PASS ru: translated keys, heading, metadata and selection match
+T-03 PASS en: translated keys, heading, metadata and selection match
+T-04 PASS All internal anchors resolve; visible navigation links activated
+T-05 PASS 2 project cards, 4 learning topics, expected HTTPS project URLs
+T-06 PASS en: width 375 px; no horizontal overflow
+T-07 PASS ru: width 375 px; no horizontal overflow
+T-08 PASS kk: width 375 px; no horizontal overflow
+T-09 PASS Tab focus and Enter language switching work
+T-10 PASS GitHub contact and privacy statement; no student ID in rendered text
+T-11 PASS English fallback and contact visible; language controls disabled without JavaScript
+T-12 PASS HTML, CSS and JS executed via inline local-source harness; no JavaScript exceptions
+T-13 PASS Unknown language rejected; no markup injected
+T-14 PASS UTF-8, viewport, landmarks and image-alt rule satisfied (no images)
+T-15 PASS All external hrefs HTTPS; no form by design; remote availability not tested
+T-16 PASS Five repeated switches, stable sections
+T-17 PASS Every dictionary key exists and is nonempty; linguistic review pending
+T-18 FAIL Not executed: no InfinityFree HTTPS URL supplied
+TOTAL 17 PASS 1 FAIL (includes blocked deployment gate)

@@ -16,5 +16,8 @@ function setLanguage(code) {
   languageButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.testid === `lang-${code}`)));
   return true;
 }
-languageButtons.forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.testid.slice(5))));
+languageButtons.forEach(button => {
+  button.disabled = false;
+  button.addEventListener('click', () => setLanguage(button.dataset.testid.slice(5)));
+});
 setLanguage('en');
