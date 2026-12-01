@@ -29,3 +29,14 @@ US-07,US,FR-08,As a visitor I want useful fallback when JavaScript is unavailabl
 AC-07,AC,US-07,"Given scripts disabled, when the site opens, then an English fallback notice and contact link remain.",high,2
 US-08,US,NFR-05,As a reviewer I want the deployed site to use HTTPS and serve all assets.,high,2
 AC-08,AC,US-08,"Given the hosted HTTPS URL, when all languages and local resources are accessed, then the site loads without broken essential assets.",high,2
+FR-09,FR,,Switch light/dark theme and remember language and theme where storage is available.,medium,3
+FR-10,FR,,Filter projects and expand localized case studies.,medium,3
+FR-11,FR,,"Read personalized education, skills and learning journal.",high,3
+NFR-07,NFR,,Gracefully handle unavailable browser storage.,high,3
+NFR-08,NFR,,Provide meaningful translated portrait alt text and remove image metadata.,high,3
+US-09,US,FR-09,As a visitor I want to choose a comfortable theme.,medium,3
+AC-09,AC,US-09,"Given either theme, when I switch it, then state and labels update; the preference adapter stores and reads both settings when available.",medium,3
+US-10,US,FR-10,As a reviewer I want to find and expand relevant project cases.,medium,3
+AC-10,AC,US-10,"Given projects, when selecting filters and expanding a case, then matching cards and localized case text appear.",medium,3
+US-11,US,NFR-07,As a visitor I want language and theme controls to work even when storage is blocked.,high,3
+AC-11,AC,US-11,"Given storage throws, when changing language or theme, then controls still work.",high,3

@@ -1,14 +1,17 @@
 # T2 — Content, privacy and ethics
-The three language dictionaries contain matching sections (intro, education, subjects, activities, projects, plans, contact, privacy). Name and KBTU affiliation are used for the requested personal portfolio. Selected subjects are described as learning topics rather than passed courses. Smart Campus Assignment 06 and ML_Project are previous user-supplied repositories. Java/ML and strength training are previously discussed interests; student must confirm they are comfortable publishing them. Major, former high school, formal awards, extracurricular memberships and career goals beyond draft learning intentions have not been confirmed. No claims of awards or completed grades are made. Add truthful details with the student’s approval before final release.
+The student supplied their name, major, KBTU year 3 semester 5, former Lyceum 119 in Almaty, backend career goal, hobbies, GitHub profile and portrait. The curriculum VTIPO(1).pdf, page 3, is used to select study areas from semesters 1–4 and mark semester 5 topics as current; it is not proof of individual grades or certification. Project summaries reflect previously supplied Smart Campus Assignment06, Practice13 and ML_Project evidence. Learning journal notes are AI-drafted educational summaries and require student review. All essential sections are translated into English, Russian and Kazakh.
 
 | Item | Classification | Source / owner |
 |---|---|---|
-| Name, university | public after student approval | student |
-| Learning topics, project descriptions | public after review | student coursework |
-| GitHub profile and project links | public | user-provided repository URLs |
-| Major, school, awards and clubs | omitted until confirmed | student |
-| Student ID, schedule, group | submission metadata only; no website display | student / course |
-| Phone, address, grades, credentials, private photos | omitted | private |
-| Graphics | original CSS typographic decoration | generated for project; no external images |
+| Name, major, university, school, year | public; student supplied | student |
+| Hobbies and career goals | public; student supplied | student |
+| Selected subjects | public summary | curriculum, p. 3; student coursework |
+| Projects and GitHub links | public after review | student-supplied prior project links |
+| Portrait | public candidate; review before publication | student-supplied photo, cropped to remove background passer-by; no EXIF |
+| Journal | public after review | AI-drafted original educational text |
+| Formal awards and club membership | omitted | no evidence provided |
+| Student ID, schedule, group | submission metadata only | student / course |
+| Phone, address, grades, credentials | omitted | private |
+| Decorative project artwork | public | original CSS; no external assets |
 
-Privacy risks: oversharing (publish only approved facts), copyright (no third-party photos/icons), false claims (omit unverified details), translation bias (student reviews all versions), account security (unique password, MFA if available, never commit credentials). Contact is via GitHub profile; no messages or visitor data are collected by the application. Hosting provider may maintain its own logs. No other person’s information or photos used.
+Risks: oversharing (confirm portrait/public content), copyright (student must confirm image rights), false claims (no invented awards or proficiency), translation bias (student must review all versions), account security (MFA and never commit credentials). Only language/theme preferences are stored locally when available. No contact form, analytics or accounts. Hosting and GitHub have their own privacy practices. The original photo and curriculum PDF are not included in the public repository.

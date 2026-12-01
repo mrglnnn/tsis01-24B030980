@@ -1,5 +1,5 @@
 # T1 — Requirements and Agile plan
-Audience: KBTU classmates, instructor and potential collaborators. Goal: a readable personal learning portfolio that explains academic interests and shows existing project work without exposing private details. Scope: one multilingual page, section navigation, project links, privacy and professional contact. No accounts, backend, payments, tracking or contact form. Constraints: free hosting on InfinityFree; UTF-8; KK/RU/EN; 375 px; exact submission structure. Risks: unconfirmed biography, translation quality, hosting restrictions, inaccessible controls, incomplete human evidence. Do not invent personal facts.
+Audience: KBTU classmates, instructor and potential collaborators. Goal: a readable personal learning portfolio that explains academic interests and shows existing project work without exposing private details. Scope: one multilingual page, section navigation, project links, privacy and professional contact. No accounts, backend, payments, tracking or contact form. Constraints: free hosting on InfinityFree; UTF-8; KK/RU/EN; 375 px; exact submission structure. Risks: unreviewed translations and portrait publication, translation quality, hosting restrictions, inaccessible controls, incomplete human evidence. Do not invent personal facts.
 
 ## Requirements baseline
 - FR-01: Switch among KK, RU and EN from the page header.
@@ -42,6 +42,22 @@ Audience: KBTU classmates, instructor and potential collaborators. Goal: a reada
 | 1 | High | requirements, content, structure, first usable page | Local implementation |
 | 2 | High | translations, keyboard, responsive design, local verification | Local implementation |
 | 2 | High | human review, teacher checkpoints, InfinityFree, form | Pending student |
-| 2 | Medium | confirm school, major, achievements and translations | Pending student |
+| 3 | High | add confirmed education, portrait, backend focus and hobbies | Implemented locally |
+| 3 | Medium | theme, preferences, project filtering and journal | Implemented locally |
+| 3 | High | review public content, human and hosted testing | Pending student |
 
 These are local development iterations, not claims of teacher approval. Checkpoint changes remain pending until real supervision occurs.
+
+## Iteration 3 — personalized requirements
+- FR-09: Switch light/dark theme and remember language and theme where storage is available.
+- FR-10: Filter projects and expand localized case studies.
+- FR-11: Read personalized education, skills and learning journal.
+- NFR-07: Gracefully handle unavailable browser storage.
+- NFR-08: Provide meaningful translated portrait alt text and remove image metadata.
+- US-09: As a visitor I want to choose a comfortable theme.
+- AC-09: Given either theme, when I switch it, then state and labels update; the preference adapter stores and reads both settings when available.
+- US-10: As a reviewer I want to find and expand relevant project cases.
+- AC-10: Given projects, when selecting filters and expanding a case, then matching cards and localized case text appear.
+- US-11: As a visitor I want language and theme controls to work even when storage is blocked.
+- AC-11: Given storage throws, when changing language or theme, then controls still work.
+The student supplied the school, major, year, direction, interests and a portrait; no formal awards or group were supplied. The new project follows these inputs.

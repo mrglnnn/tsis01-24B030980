@@ -1,16 +1,14 @@
 # T7 — Agentic review and verification
-AI-assisted self-review in the current ChatGPT session against course requirements, privacy, security, accessibility and maintainability. This is not independent student approval; student must inspect evidence and approve decisions.
+AI-assisted review of the previous version and the personalized iteration. These are development decisions, not fabricated student or teacher approvals. The student must inspect and approve them.
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 |---|---|---|---|---|
-| R-01 | Add privacy to header navigation | accepted | All key sections directly reachable | src/index.html; T-04 |
-| R-02 | Disable language controls until JS initializes | accepted | No misleading interactive control without JS | src/index.html, src/app.js; T-11 |
-| R-03 | Add explicit unknown-language rejection and textContent | accepted | Avoid injection and invalid state | src/app.js; T-13 |
-| R-04 | Run direct local URL browser tests | corrected | Sandbox policy blocks HTTP/file navigation; inline-source harness is a narrower local check, not deployment | tests/check_site.py; T-12, T-18 |
-| R-05 | Introduce localStorage to persist language | rejected | No persistence required; avoids needless browser state | src/app.js; T-16 |
-| R-06 | Add a contact form/backend | rejected | GitHub contact covers requirement without collecting data | src/index.html; T-10,T-15 |
+| R-01 | Keep privacy in header navigation | accepted | Every required section reachable | src/index.html; T-04 |
+| R-02 | Disable inactive controls until JS initializes | accepted | Useful no-script fallback | src/index.html, src/app.js; T-11 |
+| R-03 | Allowlist values and use textContent | accepted | Avoid invalid state or injection | src/app.js; T-13 |
+| R-04 | Verify preference persistence by direct local URL reload | corrected | Navigation blocked; in-memory adapter test is narrower, actual hosted reload pending | tests/check_site.py; T-20 |
+| R-05 | Store language/theme | accepted | Student requested both themes; guarded storage handles failure | src/app.js; T-19,T-20,T-24 |
+| R-06 | Add contact form/backend | rejected | GitHub contact meets scope without collecting visitor data | src/index.html; T-10,T-15 |
+| R-07 | Use the supplied full portrait | corrected | Crop background passer-by and strip metadata | src/assets/portrait.webp; T-25 |
 
-Review evidence: commits in local Git history; test logs and screenshots. The five decisions are AI-assisted development decisions, not a record of teacher or student acceptance. A separate student/agent review exchange and final approval still required.
-
-## AI exchange record
-One actual user request in this conversation initiated the work; exact prompt and first usable artifact saved in docs/evidence. The six exchange slots are explicitly unfinished. They contain suggested prompts for genuine future exchanges, not fabricated transcripts. Copy the exact prompts and complete responses from actual AI conversations into these slots, evaluate and save them before final grading. Do not treat the suggested prompts as executed.
+The six exchange slots from the earlier project are not complete transcripts. Preserve six real exact prompts and complete responses from actual AI interactions, including planning, implementation, testing, debugging, refactoring and review. The student must evaluate them. The current personalization request and supplied details were used in this iteration; the resulting code is present in Git history. No invented dialogue or approval is claimed.

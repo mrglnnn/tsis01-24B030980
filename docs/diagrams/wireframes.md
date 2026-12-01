@@ -1,3 +1,2 @@
 # Low-fidelity wireframes
-Desktop: `[name / language buttons]` then horizontal section navigation; `[intro text | monogram]`; two-column education and subjects cards; activities; two project cards; plans; contact; privacy.
-Mobile (375px): `[name] [KK RU EN]`, wrapping navigation, single column intro, education, subjects, activities, projects, plans, contact, privacy; controls remain reachable without horizontal scroll.
+Desktop: header with name, languages and theme; anchor nav; hero text | portrait; two-column journey and skills; project filter and 2-column cards; 3-column journal; interests; plan; contact; privacy. Mobile 375px: header wraps; hero, portrait, cards and other sections stack in one column; controls remain visible. Native details expand inline. No modal or menu required.

@@ -1,19 +1,7 @@
 flowchart LR
  subgraph Desktop
-  direction TB
-  D1[Brand + language buttons] --> D2[Section navigation]
-  D2 --> D3[Intro | Monogram]
-  D3 --> D4[Education | Learning]
-  D4 --> D5[Activities + project cards]
-  D5 --> D6[Plans + contact + privacy]
+ H[Header / languages / theme] --> I[Hero text / portrait] --> E[Journey / skills grid] --> P[Project filters / cards] --> J[Journal / interests / plans] --> F[Contact / privacy]
  end
- subgraph Mobile_375px
-  direction TB
-  M1[Brand + language buttons] --> M2[Wrapping navigation]
-  M2 --> M3[Intro]
-  M3 --> M4[Monogram]
-  M4 --> M5[Education]
-  M5 --> M6[Learning]
-  M6 --> M7[Activities + stacked projects]
-  M7 --> M8[Plans + contact + privacy]
+ subgraph Mobile
+ M[Wrapped header] --> T[Hero text] --> A[Portrait] --> S[Stacked sections and cards] --> C[Contact / privacy]
  end
