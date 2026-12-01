@@ -16,7 +16,7 @@ T-14,,accessibility,Inspect metadata and image,Required semantics present,"UTF-8
 T-15,,security,Inspect external hrefs and forms,No insecure external links or forms,HTTPS link targets only; no form; remote status not tested,PASS,2026-12-01,docs/evidence/t-15.png,
 T-16,AC-01,repeat,Switch languages repeatedly,Stable translated UI,Five successive language switches; correct state,PASS,2026-12-01,docs/evidence/t-16.png,
 T-17,,translation,Compare dictionaries,All keys present,Identical complete dictionary keys in three languages; human linguistic review pending,PASS,2026-12-01,docs/evidence/t-17.png,
-T-18,AC-08,deployment,Check hosted HTTPS in three languages,Hosted assets and paths verified,AssertionError('Not executed: InfinityFree HTTPS URL not supplied'),FAIL,2026-12-01,,
+T-18,AC-08,deployment,Check hosted HTTPS in three languages,Hosted assets and paths verified,AssertionError('Not executed in local harness: hosted evidence recorded separately in docs'),FAIL,2026-12-01,,
 T-19,AC-09,theme,Toggle twice,Light and dark state correct,Both themes toggle and announce state correctly,PASS,2026-12-01,docs/evidence/t-19.png,
 T-20,AC-09,storage,Use in-memory storage adapter; save and reapply preferences,Preference adapter saves and reads values,Preference read/write via in-memory test double passed; real reload on host pending,PASS,2026-12-01,docs/evidence/t-20.png,
 T-21,AC-10,filter,Select each category,Correct cards and count,"Backend 1, engineering 2, web 1, all 4",PASS,2026-12-01,docs/evidence/t-21.png,
@@ -25,3 +25,7 @@ T-23,AC-04,responsive,"375px dark mode, all languages",No horizontal scroll,Dark
 T-24,AC-11,failure,Simulate denied localStorage,Controls still work,Language and theme work when storage access throws,PASS,2026-12-01,docs/evidence/t-24.png,
 T-25,AC-06,privacy,Inspect shipped portrait,No EXIF; optimized asset,Portrait metadata stripped; 121 KiB,PASS,2026-12-01,docs/evidence/t-25.png,
 T-26,AC-04,responsive,Measure portrait geometry at three widths,"Square portrait, equal frame margins","Square portrait and equal frame padding at 1440, 800 and 375 px",PASS,2026-12-01,docs/evidence/t-26.png,
+T-27,AC-04,responsive,Measure mobile spacing and text in each language,Readable sizing and no overflow,All 3 languages at 375px: project descriptions >=17px; cards >=24px apart; sections >=44px padding; no horizontal overflow,PASS,2026-12-01,docs/evidence/t-27.png,
+T-28,AC-08,deployment evidence,Review screenshots supplied by student,Hosted pages visible in 3 languages and dark mode,User screenshots show the hosted pre-feedback site; three languages and dark desktop/project cards visible,PASS,2026-12-01,docs/evidence/host-desktop-dark-kk.png,Visual evidence only; no independent network fetch
+T-29,AC-08,student-reported deployment,Student selected 12 deployment checklist items,Student confirms hosted functions,All 12 marked checked by student; not independently executed; predates CSS change,PASS,2026-12-01,docs/evidence/host-projects-dark-kk.png,Retest after uploading changed CSS
+T-30,AC-04,manual usability,Peer reads mobile project descriptions on iPhone 17 Pro Max,Comfortable text and spacing,Peer reported small text and cramped spacing,FAIL,2026-12-01,docs/evidence/peer-feedback.md,Local CSS improvement; T-27 PASS; peer retest pending

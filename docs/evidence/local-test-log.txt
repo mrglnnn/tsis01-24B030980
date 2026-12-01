@@ -16,12 +16,14 @@ T-14 PASS UTF-8, viewport, main, heading and meaningful image alt
 T-15 PASS HTTPS link targets only; no form; remote status not tested
 T-16 PASS Five successive language switches; correct state
 T-17 PASS Identical complete dictionary keys in three languages; human linguistic review pending
-T-18 FAIL AssertionError('Not executed: InfinityFree HTTPS URL not supplied')
+T-18 FAIL AssertionError('Not executed in local harness: hosted evidence recorded separately in docs')
 T-19 PASS Both themes toggle and announce state correctly
 T-20 PASS Preference read/write via in-memory test double passed; real reload on host pending
 T-21 PASS Backend 1, engineering 2, web 1, all 4
 T-22 PASS Case study expands and remains open after language switch
 T-23 PASS Dark mode: no horizontal overflow in all three languages
 T-24 PASS Language and theme work when storage access throws
-T-25 PASS Portrait metadata stripped; 82 KiB
-MODE inline local-source harness TOTAL 24 PASS 1 FAIL (includes blocked deployment gate)
+T-25 PASS Portrait metadata stripped; 121 KiB
+T-26 PASS Square portrait and equal frame padding at 1440, 800 and 375 px
+T-27 PASS All 3 languages at 375px: project descriptions >=17px; cards >=24px apart; sections >=44px padding; no horizontal overflow
+MODE inline local-source harness TOTAL 26 PASS 1 FAIL (includes blocked deployment gate)

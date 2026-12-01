@@ -11,4 +11,6 @@ AI-assisted review of the previous version and the personalized iteration. These
 | R-06 | Add contact form/backend | rejected | GitHub contact meets scope without collecting visitor data | src/index.html; T-10,T-15 |
 | R-07 | Use the supplied full portrait | corrected | Crop background passer-by and strip metadata | src/assets/portrait.webp; T-25 |
 
-The six exchange slots from the earlier project are not complete transcripts. Preserve six real exact prompts and complete responses from actual AI interactions, including planning, implementation, testing, debugging, refactoring and review. The student must evaluate them. The current personalization request and supplied details were used in this iteration; the resulting code is present in Git history. No invented dialogue or approval is claimed.
+Exchange 04 and 05 now contain actual chat prompts and full text responses; four other slots remain incomplete. Preserve six real exact prompts and complete responses from actual AI interactions, including planning, implementation, testing, debugging, refactoring and review. The student must evaluate them. The current personalization request and supplied details were used in this iteration; the resulting code is present in Git history. No invented dialogue or approval is claimed.
+
+Follow-up review: peer feedback identified actual readability and spacing concerns. Mobile CSS changes and local T-27 are recorded; peer re-test remains pending. Student should review and approve changes.

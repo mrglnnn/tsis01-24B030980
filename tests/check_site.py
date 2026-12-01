@@ -62,7 +62,7 @@ with sync_playwright() as p:
  def completeness():
   assert page.evaluate('Object.values(PORTFOLIO_CONTENT).every(d=>Object.keys(d).length===Object.keys(PORTFOLIO_CONTENT.en).length && Object.keys(PORTFOLIO_CONTENT.en).every(k=>typeof d[k]==="string" && d[k].trim()))');return 'Identical complete dictionary keys in three languages; human linguistic review pending'
  test('T-17','','translation','Compare dictionaries','All keys present',completeness)
- def deployed():raise AssertionError('Not executed: InfinityFree HTTPS URL not supplied')
+ def deployed():raise AssertionError('Not executed in local harness: hosted evidence recorded separately in docs')
  test('T-18','AC-08','deployment','Check hosted HTTPS in three languages','Hosted assets and paths verified',deployed)
  def theme():
   lang('en');page.evaluate('setTheme("light")');page.locator('#theme-toggle').click();assert page.locator('html').get_attribute('data-theme')=='dark';assert page.locator('#theme-toggle').get_attribute('aria-pressed')=='true';assert page.locator('#theme-label').inner_text()=='Light mode';page.locator('#theme-toggle').click();assert page.locator('html').get_attribute('data-theme')=='light';return 'Both themes toggle and announce state correctly'
@@ -99,6 +99,16 @@ with sync_playwright() as p:
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
   return 'Square portrait and equal frame padding at 1440, 800 and 375 px'
  test('T-26','AC-04','responsive','Measure portrait geometry at three widths','Square portrait, equal frame margins',portrait_geometry)
+ def mobile_readability():
+  page.set_viewport_size({'width':375,'height':812});load(page)
+  for c in ['en','ru','kk']:
+   lang(c)
+   assert page.locator('.project-body p:not(.eyebrow)').first.evaluate('(e)=>parseFloat(getComputedStyle(e).fontSize)>=17')
+   assert page.locator('.project-grid').evaluate('(e)=>parseFloat(getComputedStyle(e).rowGap)>=24')
+   assert page.locator('.section').first.evaluate('(e)=>parseFloat(getComputedStyle(e).paddingTop)>=44')
+   assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+  page.locator('#projects').scroll_into_view_if_needed();return 'All 3 languages at 375px: project descriptions >=17px; cards >=24px apart; sections >=44px padding; no horizontal overflow'
+ test('T-27','AC-04','responsive','Measure mobile spacing and text in each language','Readable sizing and no overflow',mobile_readability)
  # Dedicated fresh screenshots.
  page=browser.new_page(viewport={'width':1440,'height':900});load(page);lang('en');page.evaluate('setTheme("light")');page.evaluate('scrollTo(0,0)');page.screenshot(path=str(E/'desktop.png'));page.evaluate('setTheme("dark")');page.screenshot(path=str(E/'desktop-dark.png'));page.set_viewport_size({'width':375,'height':812});lang('kk');page.evaluate('scrollTo(0,0)');page.screenshot(path=str(E/'mobile-kk.png'));browser.close()
 with (ROOT/'docs/tests.csv').open('w',newline='',encoding='utf-8') as f:

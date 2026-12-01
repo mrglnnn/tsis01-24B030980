@@ -1,4 +1,4 @@
-URL: https://
+URL: https://portfolio-freedev.xo.je/
 Commit: v1.0 (planned; not tagged)
 Test credentials: not required
-Known limitations: no hosted URL or launch evidence yet; local Chromium tests only; biography, translations, student approval, human testing, checkpoints and AI exchange transcripts pending.
+Known limitations: revised CSS upload and verification pending; peer retest, group, teacher checkpoints, AI transcripts and final tag pending. Student-reported hosting checks; no independent fetch.
