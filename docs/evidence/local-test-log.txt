@@ -1,0 +1,27 @@
+Chromium 144.0.7559.96
+T-01 PASS kk: all tagged text, metadata, alt and active selection match
+T-02 PASS ru: all tagged text, metadata, alt and active selection match
+T-03 PASS en: all tagged text, metadata, alt and active selection match
+T-04 PASS 8 required section markers; all anchors resolve; project link activated
+T-05 PASS 4 projects, 4 skills groups, school/university, 3 journal notes
+T-06 PASS en: 375px, no horizontal overflow
+T-07 PASS ru: 375px, no horizontal overflow
+T-08 PASS kk: 375px, no horizontal overflow
+T-09 PASS Visible keyboard focus and Enter selection
+T-10 PASS No student ID; GitHub contact; preference-only notice
+T-11 PASS English fallback and contact visible; inactive JS controls disabled
+T-12 PASS Image, CSS and JS load; no JS errors (inline local-source harness)
+T-13 PASS Unknown language, theme, category rejected; markup unchanged
+T-14 PASS UTF-8, viewport, main, heading and meaningful image alt
+T-15 PASS HTTPS link targets only; no form; remote status not tested
+T-16 PASS Five successive language switches; correct state
+T-17 PASS Identical complete dictionary keys in three languages; human linguistic review pending
+T-18 FAIL AssertionError('Not executed: InfinityFree HTTPS URL not supplied')
+T-19 PASS Both themes toggle and announce state correctly
+T-20 PASS Preference read/write via in-memory test double passed; real reload on host pending
+T-21 PASS Backend 1, engineering 2, web 1, all 4
+T-22 PASS Case study expands and remains open after language switch
+T-23 PASS Dark mode: no horizontal overflow in all three languages
+T-24 PASS Language and theme work when storage access throws
+T-25 PASS Portrait metadata stripped; 82 KiB
+MODE inline local-source harness TOTAL 24 PASS 1 FAIL (includes blocked deployment gate)

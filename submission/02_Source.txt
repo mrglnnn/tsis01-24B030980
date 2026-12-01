@@ -1,0 +1,3 @@
+Repository: not yet published (required name: tsis01-24B030980)
+Vibe platform: ChatGPT GPT-6.2 (local AI-assisted development)
+Vibe project URL: not supplied; record actual project link if applicable

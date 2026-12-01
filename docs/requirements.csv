@@ -1,0 +1,42 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Switch among KK, RU and EN from the page header.",high,1
+FR-02,FR,,Read introduction and education.,high,1
+FR-03,FR,,Browse selected learning subjects and projects.,high,1
+FR-04,FR,,"Read interests, achievements and extracurricular profile.",medium,1
+FR-05,FR,,Read future learning and career plans.,high,2
+FR-06,FR,,Open professional GitHub contact and project links.,high,2
+FR-07,FR,,Navigate directly to every named section.,high,2
+FR-08,FR,,Read the privacy notice and see graceful feedback when scripts are unavailable.,high,2
+NFR-01,NFR,,Responsive at 375 px without horizontal overflow.,high,1
+NFR-02,NFR,,"Usable with consistent headings, labels and clear focus.",high,1
+NFR-03,NFR,,"Accessible keyboard controls, semantic landmarks and meaningful language metadata.",high,2
+NFR-04,NFR,,"Privacy: no private identifiers, grades, credentials or trackers on the site.",high,2
+NFR-05,NFR,,"Security: static files, no authentication, no unsafe HTML injection, HTTPS deployment.",high,2
+NFR-06,NFR,,"Performance and maintainability: no external runtime packages; separate content, CSS and JS.",high,2
+US-01,US,FR-01,As a visitor I want to change the language so I can understand the site.,high,1
+AC-01,AC,US-01,"Given the page, when each language button is clicked, then the document language, title, metadata and essential visible text change.",high,1
+US-02,US,FR-07,As a visitor I want to navigate to education and projects quickly.,high,1
+AC-02,AC,US-02,"Given the header, when each navigation link is activated, then its matching section exists and is reachable.",high,1
+US-03,US,FR-03,As a reviewer I want to inspect learning and project evidence.,high,1
+AC-03,AC,US-03,"Given the projects and subjects sections, when read, then descriptive content and known GitHub links are present.",high,1
+US-04,US,NFR-01,As a mobile visitor I want to read without horizontal scrolling.,high,2
+AC-04,AC,US-04,"Given a 375 px viewport, when the page is opened, then no horizontal scrolling occurs.",high,2
+US-05,US,NFR-03,As a keyboard visitor I want to operate language controls and links.,high,2
+AC-05,AC,US-05,"Given keyboard navigation, when Tab and Enter activate language controls, then focus is visible and selection works.",high,2
+US-06,US,FR-06,As a privacy-conscious visitor I want a professional contact method without exposing private details.,high,2
+AC-06,AC,US-06,"Given contact and privacy sections, when read, then the professional GitHub link and privacy notice are present, without private details.",high,2
+US-07,US,FR-08,As a visitor I want useful fallback when JavaScript is unavailable.,high,2
+AC-07,AC,US-07,"Given scripts disabled, when the site opens, then an English fallback notice and contact link remain.",high,2
+US-08,US,NFR-05,As a reviewer I want the deployed site to use HTTPS and serve all assets.,high,2
+AC-08,AC,US-08,"Given the hosted HTTPS URL, when all languages and local resources are accessed, then the site loads without broken essential assets.",high,2
+FR-09,FR,,Switch light/dark theme and remember language and theme where storage is available.,medium,3
+FR-10,FR,,Filter projects and expand localized case studies.,medium,3
+FR-11,FR,,"Read personalized education, skills and learning journal.",high,3
+NFR-07,NFR,,Gracefully handle unavailable browser storage.,high,3
+NFR-08,NFR,,Provide meaningful translated portrait alt text and remove image metadata.,high,3
+US-09,US,FR-09,As a visitor I want to choose a comfortable theme.,medium,3
+AC-09,AC,US-09,"Given either theme, when I switch it, then state and labels update; the preference adapter stores and reads both settings when available.",medium,3
+US-10,US,FR-10,As a reviewer I want to find and expand relevant project cases.,medium,3
+AC-10,AC,US-10,"Given projects, when selecting filters and expanding a case, then matching cards and localized case text appear.",medium,3
+US-11,US,NFR-07,As a visitor I want language and theme controls to work even when storage is blocked.,high,3
+AC-11,AC,US-11,"Given storage throws, when changing language or theme, then controls still work.",high,3

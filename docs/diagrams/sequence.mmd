@@ -1,0 +1,12 @@
+sequenceDiagram
+ actor Visitor
+ participant UI as Portfolio UI
+ participant C as Controller
+ participant D as Dictionaries
+ participant S as Optional storage
+ Visitor->>UI: Select language or theme
+ UI->>C: Validate selection
+ C->>D: Read localized text
+ C->>UI: Update text, metadata, theme and labels
+ C->>S: Save preference if available
+ UI-->>Visitor: Updated page

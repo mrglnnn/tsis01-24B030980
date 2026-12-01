@@ -1,0 +1,2 @@
+# Agent instructions
+Scope: original static portfolio, KK/RU/EN, no auth, no dependencies in deployed files. Keep all content sections and language data-testid markers; preserve stable requirement and test IDs. No private identifiers in website, secrets, fake biography, fake AI exchanges, fake approvals or test results. Use textContent and fixed safe links. Review changes before applying; run local tests using `python3 tests/check_site.py` and inspect screenshots. Do not publish, tag or submit without student approval. Keep source and PDFs consistent with actual evidence.
