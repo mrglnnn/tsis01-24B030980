@@ -1,0 +1,35 @@
+Chromium 144.0.7559.96
+T-102 PASS en — all visible translation keys and title match
+T-103 PASS ru — all visible translation keys and title match
+T-104 PASS kk — all visible translation keys and title match
+T-105 PASS Eight required sections; every anchor resolves
+T-106 PASS en — 375 px, no overflow
+T-107 PASS ru — 375 px, no overflow
+T-108 PASS kk — 375 px, no overflow
+T-109 PASS Dark-only; old light preference cannot switch theme; language adapter works
+T-110 PASS GET /api/profile -> 200
+T-111 PASS POST /api/profile -> 405
+T-112 PASS GET /api/unknown -> 404
+T-113 PASS GET /api/projects -> 200
+T-114 PASS GET /api/skills -> 200
+T-115 PASS 11:00, 60 minutes -> free
+T-116 PASS 10:30, 60 minutes -> busy
+T-117 PASS 09:00, 60 minutes -> free
+T-118 PASS 17:30, 60 minutes -> invalid
+T-119 PASS 11:00, 0 minutes -> invalid
+T-120 PASS 11:00, 121 minutes -> invalid
+T-121 PASS 13:00, 30 minutes -> busy
+T-122 PASS 11:00, 1.5 minutes -> invalid
+T-123 PASS Skill context and localized selection persist
+T-124 PASS Allowlisted command outputs only
+T-125 PASS Search, Escape, focus restoration, shortcut and anchor all work
+T-126 PASS Reduced motion and manual pause/resume verified
+T-127 PASS No images, ID or insecure external links; no page errors
+T-128 PASS Project filters and details work
+T-129 PASS English fallback; inactive interactive buttons; contact remains
+T-130 PASS Invalid language/filter keys, types and time rejected
+T-131 PASS Visible focus and keyboard activation
+T-132 PASS Inline harness with storage access denied; controls work
+T-133 PASS Four projects, four learning groups, education and skill map
+T-134 PASS Viewport ribbon transform changes over time; fixed layer; pause stops movement
+TOTAL 33 PASS 33 FAIL 0

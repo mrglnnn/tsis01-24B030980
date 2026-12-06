@@ -1,2 +1,4 @@
 Repository: https://github.com/mrglnnn/tsis01-24B030980
-Vibe platform: ChatGPT (GPT-6.2); no separate hosted vibe project URL supplied. Existing repository, iteration 4.
+Vibe platform: ChatGPT (GPT-6.2)
+Vibe project URL: not available (no separate hosted project URL supplied)
+Release: MRG iteration 6; final documentation audit.

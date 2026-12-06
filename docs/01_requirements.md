@@ -46,7 +46,7 @@ Audience: KBTU classmates, instructor and potential collaborators. Goal: a reada
 | 3 | Medium | theme, preferences, project filtering and journal | Implemented locally |
 | 3 | High | review public content, human and hosted testing | Peer testing and seven live checks reported; review and five live checks outstanding |
 
-These are local development iterations, not claims of teacher approval. Checkpoint changes remain pending until real supervision occurs.
+These are local development iterations, not claims of teacher approval. The final student statement confirms no teacher supervision occurred; see docs/08_checkpoints.md.
 
 ## Iteration 3 — personalized requirements
 - FR-09: Switch light/dark theme and remember language and theme where storage is available.
@@ -90,14 +90,17 @@ Student explicitly approved the black/silver concept, MRG identity, living backg
 | High | MRG core, privacy removal, three-language dark/light theme | Implemented and local tests executed |
 | High | API simulation and fictional room validation | Implemented and local tests executed |
 | Medium | Skills, terminal, command palette, bento layout and workflow | Implemented and local tests executed |
-| High | Regression, source review and updated documentation | Local evidence available; hosted release and student approval pending |
+| High | Regression, source review and updated documentation | Local evidence available; see final release audit |
 
 ## Iteration 5 — dark-only and viewport-wide motion (6 December 2026)
-Student observed that the background appeared black and requested removal of light mode. FR-09/US-09/AC-09 and US-11/AC-11 supersede the previous theme-selection requirements; FR-17/AC-17 now explicitly cover a fixed viewport layer with measurable movement and pause. The previous iterations and tests are retained as historical evidence. Current source and local regression implemented; hosted check pending. No teacher approval claimed.
+Student observed that the background appeared black and requested removal of light mode. FR-09/US-09/AC-09 and US-11/AC-11 supersede the previous theme-selection requirements; FR-17/AC-17 now explicitly cover a fixed viewport layer with measurable movement and pause. The previous iterations and tests are retained as historical evidence. Current source and local regression implemented; final evidence audit below. No teacher approval claimed.
 
 ## Iteration 6 — responsive MRG core (6 December 2026)
 Student request: «давай сделаем так чтобы ядро двигалось хаотично,и реагировало на мышку».
 - FR-18: Decorative core drifts autonomously and reacts to mouse movement inside its panel.
 - US-18: As a visitor I want to see an organic, responsive visual identity.
 - AC-18: Given motion is enabled, the core drifts without input, tilts toward left and right cursor positions and remains bounded at mobile width.
-- AC-17 still requires manual pause and system reduced motion. Implemented and five targeted local checks executed; final hosted test pending.
+- AC-17 still requires manual pause and system reduced motion. Implemented and five targeted local checks executed; final evidence audit below.
+
+## Final evidence audit — 6 December 2026 (no new functional iteration)
+All 18 FR, 9 NFR and 18 acceptance criteria remain unchanged. The final local regression and core tests were rerun on iteration 6 (38 PASS). The student supplied current screenshots and Git push evidence and reported positive peer feedback. The latest hosted gates and absent teacher checkpoints are explicitly documented in T6 and T8. The documentation-only update is not counted as a new product iteration.

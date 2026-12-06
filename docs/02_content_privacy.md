@@ -15,3 +15,5 @@ The student supplied their name, KBTU year 3 semester 5, major, former Lyceum 11
 | Phone, address, grades, credentials | omitted | private |
 
 Risks: oversharing (remove current portrait and review historical public screenshots if privacy is desired); copyright (original vector geometry, no reuse of the visual reference file); false claims (no invented awards or skill percentages; API is explicitly simulated); translation bias (student linguistic review); account security (MFA, never commit tokens). Only language preferences are stored, when available. No analytics, accounts or contact form. The reference wallpaper and curriculum PDF are not shipped. Removing the active image does not erase prior Git objects, previous PDFs or cached copies.
+
+Final audit: screenshot evidence of the latest site, GitHub and terminal was supplied by the student for the course submission. The terminal image is redacted to omit local account/machine name. Review older screenshots and Git history for any private image or credential before public release; deletion from current src does not purge history.

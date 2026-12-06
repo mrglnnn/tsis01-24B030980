@@ -1,0 +1,6 @@
+135 PASS Core moves without pointer input
+136 PASS Left/right pointer tilt -15.1/14.9 degrees
+137 PASS Freeze and resume verified
+138 PASS Reduced motion centers core and stops drift
+139 PASS 375 px: drift bounded and no horizontal overflow
+TOTAL 5 PASS 5

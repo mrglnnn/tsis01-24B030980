@@ -14,10 +14,10 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "MRG iteration 6 cursor-reactive core is a local candidate; five targeted checks passed; full regression and current hosted verification pending.",
-    "HTTP and Smart Campus demos are browser-only simulations; no real service or booking.",
-    "Inline Chromium source harness; actual hosted reload, external links and additional browser compatibility not independently verified.",
-    "Earlier peer testing refers to previous release; new review and teacher checkpoint evidence pending.",
-    "Student review of translations, code, AI evidence and reflection required. Final tag and MS Forms not confirmed."
+    "Browser-only HTTP and fictional Smart Campus simulations; no actual service, database or booking.",
+    "Latest source: 38/38 local Chromium checks passed in an inline-source harness; storage adapter is not a real hosted reload.",
+    "Student supplied current desktop screenshots and reported peer feedback; HTTPS/assets, external links, actual reload and latest hosted mobile KK/RU/EN checks not independently confirmed.",
+    "No teacher supervision checkpoints were conducted. Student review of source, translations, AI evidence and reflection required.",
+    "Final tag and Microsoft Forms not confirmed; previous short commit 6160b80 is not the final SHA. No separate hosted vibe project URL supplied."
   ]
 }
