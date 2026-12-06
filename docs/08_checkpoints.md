@@ -1,12 +1,14 @@
 # Teacher supervision checkpoints
-No teacher supervision is evidenced in the current conversation. The following are agenda items, not approval records. Complete actual date, feedback, change and evidence after each meeting.
+No teacher supervision outcome was supplied. The following are required checkpoint topics, not approval records. No date, feedback or approval is invented.
 
 | Checkpoint | Scope | Actual date / feedback / change |
 |---|---|---|
-| 01 | Requirements, privacy, stories and backlog | Pending |
-| 02 | Sitemap, wireframes, UML and translation design | Pending |
-| 03 | First usable prototype and repo structure | Pending |
-| 04 | Traceability, tests, review and corrections | Pending |
-| 05 | HTTPS launch, final evidence and demonstration | Pending |
+| 01 | Requirements, privacy, stories and backlog | Not documented |
+| 02 | Sitemap, wireframes, UML and translation design | Not documented |
+| 03 | First usable prototype and repo structure | Not documented |
+| 04 | Traceability, tests, review and corrections | Not documented |
+| 05 | HTTPS launch, final evidence and demonstration | Not documented |
 
 Local iteration 1 produced requirements/design and English first output; iteration 2 added languages, navigation, graceful fallback and browser checks. These were AI-assisted local iterations, not teacher-supervised iterations.
+
+Iteration 4: student approval of the MRG concept on 6 December 2026 is not teacher approval. No new teacher checkpoint outcome was supplied. The local test and redesign evidence are documented separately.

@@ -41,10 +41,10 @@ Audience: KBTU classmates, instructor and potential collaborators. Goal: a reada
 |---|---|---|---|
 | 1 | High | requirements, content, structure, first usable page | Local implementation |
 | 2 | High | translations, keyboard, responsive design, local verification | Local implementation |
-| 2 | High | human review, teacher checkpoints, InfinityFree, form | Pending student |
+| 2 | High | human review, teacher checkpoints, InfinityFree, form | Deployment and peer testing reported; teacher records and form outstanding |
 | 3 | High | add confirmed education, portrait, backend focus and hobbies | Implemented locally |
 | 3 | Medium | theme, preferences, project filtering and journal | Implemented locally |
-| 3 | High | review public content, human and hosted testing | Pending student |
+| 3 | High | review public content, human and hosted testing | Peer testing and seven live checks reported; review and five live checks outstanding |
 
 These are local development iterations, not claims of teacher approval. Checkpoint changes remain pending until real supervision occurs.
 
@@ -53,11 +53,41 @@ These are local development iterations, not claims of teacher approval. Checkpoi
 - FR-10: Filter projects and expand localized case studies.
 - FR-11: Read personalized education, skills and learning journal.
 - NFR-07: Gracefully handle unavailable browser storage.
-- NFR-08: Provide meaningful translated portrait alt text and remove image metadata.
+- NFR-08 (iteration 3, superseded): provide translated portrait alt text and remove metadata. Iteration 4: omit personal portrait from current site; decorative SVG hidden from assistive technology.
 - US-09: As a visitor I want to choose a comfortable theme.
 - AC-09: Given either theme, when I switch it, then state and labels update; the preference adapter stores and reads both settings when available.
 - US-10: As a reviewer I want to find and expand relevant project cases.
 - AC-10: Given projects, when selecting filters and expanding a case, then matching cards and localized case text appear.
 - US-11: As a visitor I want language and theme controls to work even when storage is blocked.
 - AC-11: Given storage throws, when changing language or theme, then controls still work.
-The student supplied the school, major, year, direction, interests and a portrait; no formal awards or group were supplied. The new project follows these inputs.
+The student supplied the school, major, year, direction, interests and a portrait; no formal awards or numeric group were supplied; practice schedule Tuesday 13:00 - 16:00 was supplied. The new project follows these inputs.
+
+## Iteration 4 — MRG / BEHIND THE INTERFACE (6 December 2026)
+Student explicitly approved the black/silver concept, MRG identity, living background and interactive features. The previous portfolio is retained as the baseline in Git. New scope is client-only; no actual service API or campus booking.
+
+- FR-12: Use browser-only HTTP playground.
+- US-12: As a visitor I want to inspect simulated HTTP responses.
+- AC-12: Given method and endpoint, when Send is activated, then show 200 for valid GET, 404 unknown endpoint or 405 disallowed method.
+- FR-13: Check fictional room availability.
+- US-13: As a visitor I want to try booking validation.
+- AC-13: Given time and duration, when Check is activated, then return available, overlap or invalid without booking real rooms.
+- FR-14: Explore technology contexts.
+- US-14: As a visitor I want to inspect learning context.
+- AC-14: Given a technology, when selected, then show the localized learning context and retain selection on language change.
+- FR-15: Run predefined terminal commands.
+- US-15: As a visitor I want to inspect portfolio facts.
+- AC-15: Given a predefined command, when selected, then show only its safe static output.
+- FR-16: Use searchable quick navigation.
+- US-16: As a visitor I want to reach a section quickly.
+- AC-16: Given the quick navigation dialog, when search, Escape, keyboard shortcut or result selection is used, then filtering, closing, focus and navigation work.
+- FR-17: Control decorative animation.
+- US-17: As a visitor I want to avoid unwanted motion.
+- AC-17: Given system reduced motion or the pause control, when enabled, then continuous motion stops without hiding content.
+- NFR-09: Reduced motion and manual animation pause.
+
+| Priority | Work | Actual status |
+|---|---|---|
+| High | MRG core, privacy removal, three-language dark/light theme | Implemented and local tests executed |
+| High | API simulation and fictional room validation | Implemented and local tests executed |
+| Medium | Skills, terminal, command palette, bento layout and workflow | Implemented and local tests executed |
+| High | Regression, source review and updated documentation | Local evidence available; hosted release and student approval pending |

@@ -1,2 +1,2 @@
-# Low-fidelity wireframes
-Desktop: header with name, languages and theme; anchor nav; hero text | portrait; two-column journey and skills; project filter and 2-column cards; 3-column journal; interests; plan; contact; privacy. Mobile 375px: header wraps; hero, portrait, cards and other sections stack in one column; controls remain visible. Native details expand inline. No modal or menu required.
+# Low-fidelity wireframes — iteration 4
+Desktop: header MRG, languages, theme, search; intro text | floating silver core; journey; skills grid and interactive skill map; asymmetric project cards; API demo | room demo; terminal; workflow; journal; activities; plans; GitHub contact; privacy. Mobile (375 px): controls and navigation wrap; text and MRG core stack; single-column project and lab cards; skill buttons in two columns; no horizontal page scrolling. Quick navigation dialog opens from button or keyboard shortcut. Reduced-motion mode keeps content visible.

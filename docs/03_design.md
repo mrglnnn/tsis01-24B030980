@@ -1,8 +1,14 @@
 # T3 — Software design and UML
-One semantic static document with eight required data-section markers and an additional journal section. Fixed HTTPS links connect the portfolio to previous repositories. content.js contains three matching dictionaries. app.js controls language, document metadata, translated portrait alt, theme and category filtering. It uses textContent, allowlisted values, and guarded localStorage access. Native details/summary provide keyboard-operable case studies. style.css uses responsive grids, CSS theme tokens, visible focus and reduced-motion handling. The single optimized portrait is local. No database, authentication, analytics or runtime libraries.
+Single semantic static HTML page with eight mandatory data-section markers plus journal, lab and workflow. Three language dictionaries, separate CSS and JS. The black/silver MRG identity is rendered using original inline SVG paths and CSS gradients, with floating lines, orbital rings and a pause control. Dark is default; saved user preference wins. Project cards use a responsive bento grid and native details. The skill map uses accessible buttons; each shows a localized learning context. Backend Lab includes deterministic HTTP and fictional room simulations, and a terminal with five predefined commands. Quick navigation uses a native dialog, search, keyboard shortcut and focus restoration. Nothing executes arbitrary commands or sends API requests. No server, database, authentication or runtime library is required.
 
-Decision D1: single-page anchors rather than three duplicated page trees; consistent navigation and lower hosting complexity, but fewer language-specific SEO routes.
-Decision D2: plain JavaScript/CSS rather than a framework; no build step or runtime dependencies, but translations and state require manual maintenance.
-Decision D3: GitHub contact rather than a contact form; no message processing or personal data collection, but visitors must use an external service.
-Decision D4: localStorage for optional language/theme preferences; improves repeat visits, but availability varies by browser and origin. Errors are caught; actual hosted reload still needs verification.
-Decision D5: native details/summary and CSS artwork instead of custom modal widgets or remote images; simpler keyboard access and fewer assets, but less elaborate interaction.
+## Design decisions and trade-offs
+- D1: Single-page anchors instead of duplicated pages; lower complexity but no separate localized routes.
+- D2: Plain JS/CSS instead of a framework; no build/dependency overhead but manual state and dictionary maintenance.
+- D3: GitHub contact instead of collecting visitor information; fewer privacy risks but external contact dependency.
+- D4: Guarded localStorage for optional preferences; convenient but actual hosted reload still needs verification.
+- D5: Native details and dialog; built-in semantics, but focus behavior requires explicit regression testing.
+- D6: Original CSS/SVG motion rather than external animation video or heavy 3D; lightweight design and reduced motion, but stylized rather than photorealistic.
+- D7: Browser simulations with explicitly fictional data rather than a real API; safe to host statically, but no actual server/network or real booking claims.
+- D8: Remove current portrait, use MRG monogram; less personal exposure but no photographic identity.
+
+Editable sitemap, sequence, component and wireframe sources are in docs/diagrams/.

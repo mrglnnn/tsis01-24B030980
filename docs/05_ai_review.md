@@ -11,6 +11,22 @@ AI-assisted review of the previous version and the personalized iteration. These
 | R-06 | Add contact form/backend | rejected | GitHub contact meets scope without collecting visitor data | src/index.html; T-10,T-15 |
 | R-07 | Use the supplied full portrait | corrected | Crop background passer-by and strip metadata | src/assets/portrait.webp; T-25 |
 
-Exchange 04 and 05 now contain actual chat prompts and full text responses; four other slots remain incomplete. Preserve six real exact prompts and complete responses from actual AI interactions, including planning, implementation, testing, debugging, refactoring and review. The student must evaluate them. The current personalization request and supplied details were used in this iteration; the resulting code is present in Git history. No invented dialogue or approval is claimed.
+Six genuine exchanges are transcribed from the conversation. Exchange 01 covers deployment planning; the initial requirements prompt and first usable output are archived separately. Exchange 06 is repository review; source-level review is below. Interactive response controls are transcribed as visible labels, and historical links are retained as text. Observed student actions and follow-up feedback are identified in each exchange; personal evaluation and approval still require student review. No invented dialogue or teacher approval is claimed.
 
-Follow-up review: peer feedback identified actual readability and spacing concerns. Mobile CSS changes and local T-27 are recorded; peer re-test remains pending. Student should review and approve changes.
+Follow-up review: real peer feedback identified readability and spacing issues. Mobile CSS changes and local T-27 are recorded; student reports upload and positive general peer follow-up (T-31). Student should review and approve the final documentation.
+
+## Final read-only source review — 1 December 2026
+The AI inspected src/app.js, src/index.html, src/style.css and the documented test evidence. Language and filter inputs are allowlisted, translations use textContent, and optional storage errors are caught. The controls have native buttons, aria-pressed and visible focus. Fixed HTTPS links and the lack of a contact form reduce input and privacy risks; they do not prove external link reachability. The local harness does not demonstrate real-origin reload persistence. The mobile readability correction is verified locally; a general peer report is not a measured hosted regression. Keeping one GitHub contact rather than adding an unneeded form is consistent with scope. These conclusions are source-level findings, not a claim of independent student verification. Verify external links, reload preferences and mobile layout before tagging.
+
+## Iteration 4 — source-level review, 6 December 2026
+Earlier portrait and launch decisions are historical. The current source omits the portrait and uses original SVG/CSS. The following findings were checked against source and the local regression run; student approval is still required.
+
+| ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
+|---|---|---|---|---|
+| R-08 | Replace portrait with original MRG graphic | accepted | User requested removal; no third-party image | src/index.html; T-57 |
+| R-09 | Make continuous motion optional | accepted | Reduced-motion and manual pause support | src/style.css; T-56 |
+| R-10 | Use fixed routes and strict room validation | accepted | Honest deterministic demos, no real data | src/app.js; T-40–T-52, T-60 |
+| R-11 | Rely on native dialog Escape behavior | corrected | Local test failed; explicit key handling and focus routing added | src/app.js; mrg-initial-test-log.txt; T-55 |
+| R-12 | Treat local preference adapter test as real reload | rejected | It does not prove hosted origin persistence | tests/check_mrg.py; T-39 |
+
+The initial HTTP navigation attempt was blocked by environment policy. The local harness was corrected to use the exact local sources inline. No independent hosted test or teacher approval is claimed.

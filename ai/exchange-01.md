@@ -1,21 +1,58 @@
 ---
 id: 1
-date:
-tool:
-model:
+date: 2026-12-01
+tool: ChatGPT
+model: GPT-6.2
 stage: planning
 ---
 ## Prompt summary
-Suggested planning exchange; NOT EXECUTED as a separate AI conversation.
+Plan safe integration of local development history with the public repository (deployment planning; original requirements prompt separately archived).
 ## Exact prompt
-Suggested prompt to send (not an actual transcript): Review the attached TSIS requirements.csv, scope, privacy inventory and backlog against the instructor guide. Identify gaps and propose a prioritized plan. Do not invent personal facts or approvals.
+после remote ничего не выходит
 ## Complete response
-Pending actual response. Do not invent.
+Значит, локальный проект ещё не подключён к GitHub. Все 11 коммитов при этом сохранились.
+
+## Шаг 1. Подключи репозиторий
+
+Введи в Terminal:
+
+```bash
+git remote add origin https://github.com/mrglnnn/tsis01-24B030980.git
+```
+
+## Шаг 2. Проверь подключение
+
+```bash
+git remote -v
+```
+
+Должно выйти:
+
+```text
+origin https://github.com/mrglnnn/tsis01-24B030980.git (fetch)
+origin https://github.com/mrglnnn/tsis01-24B030980.git (push)
+```
+
+## Шаг 3. Получи историю с GitHub
+
+```bash
+git fetch origin
+```
+
+## Шаг 4. Проверим обе истории коммитов
+
+```bash
+git log --oneline --graph --all -20
+```
+
+**Отправь результат последней команды.**
+
+Поскольку ты ранее загружал файлы через сайт GitHub, нам нужно безопасно объединить две истории коммитов. Пока не выполняй `git push --force`, чтобы не потерять уже загруженные файлы.
 ## Output used
-Pending.
+Remote setup and safe fetch before merging.
 ## Problems found
-Pending.
+Remote and local histories were unrelated; authentication later failed.
 ## Changes made
-Pending.
+Student supplied actual Git log with both histories; proceeded with merge and GitHub Desktop.
 ## Verification sources
-Pending actual exchange and student evaluation.
+Actual student terminal output and host-github-insights.png. Observed adoption by student; personal evaluation still requires student review.

@@ -1,0 +1,107 @@
+Chromium 144.0.7559.96
+T-32 PASS en — all visible translation keys and title match
+T-33 PASS ru — all visible translation keys and title match
+T-34 PASS kk — all visible translation keys and title match
+T-35 FAIL Page.evaluate: SyntaxError: missing ) after argument list
+    at eval (<anonymous>)
+    at UtilityScript.evaluate (<anonymous>:290:30)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+T-36 PASS en — 375 px, no overflow
+T-37 PASS ru — 375 px, no overflow
+T-38 PASS kk — 375 px, no overflow
+T-39 PASS Theme and language stored in test double; hosted reload pending
+T-40 PASS GET /api/profile -> 200
+T-41 PASS POST /api/profile -> 405
+T-42 PASS GET /api/unknown -> 404
+T-43 PASS GET /api/projects -> 200
+T-44 PASS GET /api/skills -> 200
+T-45 PASS 11:00, 60 minutes -> free
+T-46 PASS 10:30, 60 minutes -> busy
+T-47 PASS 09:00, 60 minutes -> free
+T-48 PASS 17:30, 60 minutes -> invalid
+T-49 PASS 11:00, 0 minutes -> invalid
+T-50 PASS 11:00, 121 minutes -> invalid
+T-51 PASS 13:00, 30 minutes -> busy
+T-52 PASS 11:00, 1.5 minutes -> invalid
+T-53 PASS Skill context and localized selection persist
+T-54 PASS Allowlisted command outputs only
+T-55 FAIL AssertionError
+T-56 FAIL Locator.click: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("#motion-toggle")
+    - locator resolved to <button type="button" class="motion" id="motion-toggle" aria-pressed="false">Pause motion</button>
+  - attempting click action
+    - waiting for element to be visible, enabled and st
+T-57 PASS No images, ID or insecure external links; no page errors
+T-58 FAIL Locator.click: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator("[data-filter=backend]")
+    - locator resolved to <button type="button" aria-pressed="false" data-filter="backend">…</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - e
+T-59 PASS English fallback; inactive interactive buttons; contact remains
+T-60 PASS Invalid keys, types and time rejected
+T-61 FAIL AssertionError
+T-62 PASS Inline harness with storage access denied; controls work
+T-63 PASS Four projects, four learning groups, education and skill map
+Traceback (most recent call last):
+  File "/tmp/mrg/tsis01-24B030980/tests/check_mrg.py", line 77, in <module>
+    page.set_viewport_size({'width':375,'height':812});lang('kk');page.evaluate('scrollTo(0,0)');page.screenshot(path=str(E/'mrg-mobile.png'),animations='disabled');page.set_viewport_size({'width':1440,'height':900});lang('en');page.locator('#api-send').scroll_into_view_if_needed();page.screenshot(path=str(E/'mrg-lab.png'),animations='disabled');browser.close()
+                                                       ~~~~^^^^^^
+  File "/tmp/mrg/tsis01-24B030980/tests/check_mrg.py", line 26, in lang
+    page.get_by_test_id('lang-'+c).click();assert page.locator('html').get_attribute('lang')==c;assert page.evaluate('document.title===PORTFOLIO_CONTENT[document.documentElement.lang].title');assert page.evaluate('Array.from(document.querySelectorAll("[data-i18n]")).every(e=>e.textContent===PORTFOLIO_CONTENT[document.documentElement.lang][e.dataset.i18n])');return c+' — all visible translation keys and title match'
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 15637, in click
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.click(
+        ^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        )
+        ^
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_locator.py", line 162, in click
+    return await self._frame._click(self._selector, strict=True, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 3000ms exceeded.
+Call log:
+  - waiting for get_by_test_id("lang-kk")
+    - locator resolved to <button lang="kk" type="button" aria-pressed="false" data-testid="lang-kk">ҚАЗ</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <dialog open="" id="quick-dialog" aria-labelledby="quick-title">…</dialog> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <dialog open="" id="quick-dialog" aria-labelledby="quick-title">…</dialog> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    5 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <dialog open="" id="quick-dialog" aria-labelledby="quick-title">…</dialog> intercepts pointer events
+    - retrying click action
+      - waiting 500ms
+

@@ -1,11 +1,11 @@
 {
   "student_id": "24B030980",
   "full_name": "Aman Margulan",
-  "group": "",
+  "group": "Tue, 13 - 16",
   "site_url": "https://portfolio-freedev.xo.je/",
   "repo_url": "https://github.com/mrglnnn/tsis01-24B030980",
   "release_tag": "v1.0",
-  "vibe_platform": "ChatGPT (GPT-6.2; local AI-assisted generation)",
+  "vibe_platform": "ChatGPT",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -14,10 +14,10 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Group not provided; student review of biography and translations pending",
-    "Student reports hosted checks for previous version; revised CSS upload and repeat checks pending",
-    "Peer feedback recorded; revised mobile layout retest pending",
-    "Teacher checkpoints and six complete evaluated AI exchanges pending",
-    "Final tag v1.0 and exact commit SHA not yet confirmed; Microsoft Forms not submitted"
+    "MRG iteration 4 is a local candidate; redeployment and hosted verification pending.",
+    "HTTP and Smart Campus demos are browser-only simulations; no real service or booking.",
+    "Inline Chromium source harness; actual hosted reload, external links and additional browser compatibility not independently verified.",
+    "Earlier peer testing refers to previous release; new review and teacher checkpoint evidence pending.",
+    "Student review of translations, code, AI evidence and reflection required. Final tag and MS Forms not confirmed."
   ]
 }

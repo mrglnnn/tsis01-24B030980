@@ -1,12 +1,13 @@
 sequenceDiagram
  actor Visitor
- participant UI as Portfolio UI
- participant C as Controller
- participant D as Dictionaries
- participant S as Optional storage
- Visitor->>UI: Select language or theme
- UI->>C: Validate selection
- C->>D: Read localized text
- C->>UI: Update text, metadata, theme and labels
- C->>S: Save preference if available
- UI-->>Visitor: Updated page
+ participant UI as Lab UI
+ participant C as Client controller
+ participant D as Local dictionaries
+ Visitor->>UI: Select HTTP method and endpoint
+ Visitor->>UI: Send request
+ UI->>C: apiResult(method, endpoint)
+ C->>C: Validate allowlist and method
+ C-->>UI: Simulated status and JSON
+ UI->>D: Localize response status
+ UI-->>Visitor: Show status, JSON, flow animation
+ Note over UI,C: Browser-only simulation; no network request
