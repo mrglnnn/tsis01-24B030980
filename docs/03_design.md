@@ -14,3 +14,6 @@ Single semantic static HTML page with eight mandatory data-section markers plus 
 Editable sitemap, sequence, component and wireframe sources are in docs/diagrams/.
 
 - D9: Full-viewport SVG with three independently drifting ribbons rather than a background video; visible motion beyond the core, no asset download or runtime dependency, but it must remain behind readable content.
+
+## Iteration 6 — core motion controller
+D10: Bounded random targets with exponential interpolation and pointer attraction rather than physics or WebGL. The panel-relative pointer produces tilt and soft glow; drift continues without a mouse. Limits scale with viewport; CSS clips decoration. requestAnimationFrame is cancelled on pause, reduced motion, hidden tab or offscreen panel. No pointer coordinates are stored beyond current transient state or transmitted. Trade-off: organic motion rather than exact physical simulation. The core is decorative; all content remains available without it.

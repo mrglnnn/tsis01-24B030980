@@ -15,3 +15,6 @@ Use textContent for translated text and JSON; allowlisted routes, language/filte
 
 ## Iteration 5 — current local regression
 33/33 PASS (T-64–T-96) in the exact-source inline Chromium harness. T-71 confirms dark-only appearance, absence of theme selector and language storage adapter. T-88 checks reduced motion and pause/resume. T-96 samples computed SVG transform before and after 900 ms and confirms the fixed layer, pointer transparency and stable transform while paused. All previous rows T-01–T-63 are historical. No hosted motion, live reload, fresh peer test or external link reachability is claimed. Evidence: docs/evidence/mrg5-test-log.txt and mrg5-test-results.csv. Reproducible command: python3 tests/check_mrg_dark.py. The old harnesses test historical requirements and are not current release checks.
+
+## Iteration 6 — targeted local checks
+T-97–T-101: 5/5 PASS in Chromium, exact-source inline harness. Autonomous transform changes, left/right pointer tilt (-15.1/+14.9 degrees), pause/resume, reduced-motion centering, bounded 375 px motion/no overflow verified. Earlier 33 checks from iteration 5 remain historical; the full regression suite has not been rerun for iteration 6. Run `python3 tests/check_mrg_core.py`. Hosted verification still required.

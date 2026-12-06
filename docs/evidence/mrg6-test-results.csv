@@ -1,0 +1,6 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-97,AC-18,motion,Sample core transform 900 ms apart,Autonomous drift,Core moves without pointer input,PASS,2026-12-06,docs/evidence/mrg-t-97.png,
+T-98,AC-18,motion,Move pointer to left and right of core,Opposite tilt,Left/right pointer tilt -15.1/14.9 degrees,PASS,2026-12-06,docs/evidence/mrg-t-98.png,
+T-99,AC-17,accessibility,Pause and resume,Freeze and restart,Freeze and resume verified,PASS,2026-12-06,docs/evidence/mrg-t-99.png,
+T-100,AC-17,accessibility,Enable reduced motion,"Centered, static core",Reduced motion centers core and stops drift,PASS,2026-12-06,docs/evidence/mrg-t-100.png,
+T-101,AC-18,responsive,Animate at 375 px,Bounded motion and no overflow,375 px: drift bounded and no horizontal overflow,PASS,2026-12-06,docs/evidence/mrg-t-101.png,

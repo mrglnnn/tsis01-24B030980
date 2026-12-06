@@ -94,3 +94,10 @@ Student explicitly approved the black/silver concept, MRG identity, living backg
 
 ## Iteration 5 — dark-only and viewport-wide motion (6 December 2026)
 Student observed that the background appeared black and requested removal of light mode. FR-09/US-09/AC-09 and US-11/AC-11 supersede the previous theme-selection requirements; FR-17/AC-17 now explicitly cover a fixed viewport layer with measurable movement and pause. The previous iterations and tests are retained as historical evidence. Current source and local regression implemented; hosted check pending. No teacher approval claimed.
+
+## Iteration 6 — responsive MRG core (6 December 2026)
+Student request: «давай сделаем так чтобы ядро двигалось хаотично,и реагировало на мышку».
+- FR-18: Decorative core drifts autonomously and reacts to mouse movement inside its panel.
+- US-18: As a visitor I want to see an organic, responsive visual identity.
+- AC-18: Given motion is enabled, the core drifts without input, tilts toward left and right cursor positions and remains bounded at mobile width.
+- AC-17 still requires manual pause and system reduced motion. Implemented and five targeted local checks executed; final hosted test pending.

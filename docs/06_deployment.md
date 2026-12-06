@@ -6,3 +6,6 @@ Group: Tue, 13 - 16. Vibe-coding platform: ChatGPT (GPT-6.2); no separate hosted
 
 ## Iteration 5 release update
 Student reported 17 commits and described the background as static/black. The exact remote commit count is not independently verified. Replace the four source files with the dark-only iteration 5 version. Verify visible background motion with reduced-motion off, and verify Pause motion and system reduced motion. Local current tests T-64–96 passed; the public version and fresh peer results remain unconfirmed. Do not create the v1.0 tag until the actual final code and all documentation are committed.
+
+## Iteration 6 release candidate
+Upload final src files; verify autonomous core and mouse response on desktop, pause and reduced motion, mobile layout and all previous functions. The latest source has five targeted local checks; hosted verification and full regression remain unconfirmed.

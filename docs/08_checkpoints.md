@@ -14,3 +14,5 @@ Local iteration 1 produced requirements/design and English first output; iterati
 Iteration 4: student approval of the MRG concept on 6 December 2026 is not teacher approval. No new teacher checkpoint outcome was supplied. The local test and redesign evidence are documented separately.
 
 Iteration 5: student visual feedback and design change on 6 December 2026. This is not a teacher checkpoint; no new teacher outcome supplied.
+
+Iteration 6: student requested organic motion and mouse interaction. No teacher checkpoint outcome supplied.

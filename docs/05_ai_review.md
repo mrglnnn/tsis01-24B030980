@@ -33,3 +33,6 @@ The initial HTTP navigation attempt was blocked by environment policy. The local
 
 ## Iteration 5 — student feedback and follow-up source review
 The student requested a dark-only interface and floating lines outside the core. Accepted: fixed original SVG backdrop, dark-only appearance and shared pause/reduced-motion controls. Verified with T-71, T-88 and T-96. The earlier theme-selection decisions and tests are historical. The user asked about commit counts: do not manufacture commits; group actual source and evidence changes in meaningful commits. Student review and current-host verification remain required.
+
+## Iteration 6 — core follow-up review
+Accepted bounded interpolated targets, pointer tilt and shared pause; rejected unbounded random jumps as distracting and potentially clipped. No external animation library. Verified by T-97–T-101. Student requested the behavior; review of the new release remains pending.

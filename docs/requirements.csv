@@ -59,3 +59,6 @@ FR-17,FR,,"Control decorative animation, including viewport-wide floating silver
 US-17,US,FR-17,As a visitor I want to avoid unwanted motion.,high,4
 AC-17,AC,US-17,"Given normal motion, ribbon transforms change over time; given reduced motion or pause, continuous motion stops without hiding content.",high,5
 NFR-09,NFR,,Respect reduced-motion preferences and allow pausing continuous animations; no external runtime assets.,high,4
+FR-18,FR,,Decorative MRG core drifts autonomously and reacts to cursor within its panel.,medium,6
+US-18,US,FR-18,"As a visitor I want to see an organic, responsive visual identity.",medium,6
+AC-18,AC,US-18,"Given motion is enabled, the core drifts without input, tilts toward left and right cursor positions and remains bounded at mobile width.",medium,6

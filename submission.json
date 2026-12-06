@@ -14,7 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "MRG iteration 5 dark-only viewport animation is a local candidate; current hosted verification pending.",
+    "MRG iteration 6 cursor-reactive core is a local candidate; five targeted checks passed; full regression and current hosted verification pending.",
     "HTTP and Smart Campus demos are browser-only simulations; no real service or booking.",
     "Inline Chromium source harness; actual hosted reload, external links and additional browser compatibility not independently verified.",
     "Earlier peer testing refers to previous release; new review and teacher checkpoint evidence pending.",

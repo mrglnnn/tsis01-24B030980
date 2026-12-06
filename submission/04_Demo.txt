@@ -1,4 +1,4 @@
 URL: https://portfolio-freedev.xo.je/
 Commit: v1.0 (planned; obtain SHA after final push and tag)
 Test credentials: not required
-Known limitations: MRG iteration 5 candidate tested locally with inline-source Chromium harness, current version not yet uploaded/verified. Simulations are client-only. Actual hosted reload, link reachability, fresh peer review and teacher checkpoints remain unconfirmed. Student must complete final live verification and form.
+Known limitations: MRG iteration 6 candidate tested locally with inline-source Chromium harness, five targeted checks passed; full regression and current hosted verification pending. Simulations are client-only. Actual hosted reload, link reachability, fresh peer review and teacher checkpoints remain unconfirmed. Student must complete final live verification and form.
