@@ -40,3 +40,29 @@ const sections=[...document.querySelectorAll('main>section')];function onScroll(
 if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('reveal');io.unobserve(e.target)}}),{threshold:.08});sections.forEach(s=>io.observe(s))}renderInteractive();filterQuick();
 
 if(matchMedia("(pointer:fine)").matches){document.querySelectorAll(".project,.tile").forEach(card=>card.addEventListener("pointermove",e=>{const r=card.getBoundingClientRect();card.style.setProperty("--spot-x",`${e.clientX-r.left}px`);card.style.setProperty("--spot-y",`${e.clientY-r.top}px`)}))}
+
+// Organic drift: independent random targets, damped interpolation and bounded pointer attraction.
+// Only the decorative transform is updated. Pointer coordinates are never retained or transmitted.
+(()=>{
+ const panel=document.querySelector('.core-visual'), core=panel.querySelector('.orbital');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ let x=0,y=0,rx=0,ry=0,rz=0,g=0,tx=0,ty=0,tr=0,next=0,last=0,frame=0,visible=true,pointer=null;
+ const clamp=(v,lo,hi)=>Math.min(hi,Math.max(lo,v));
+ function stop(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;}
+ function paint(){core.style.setProperty('--core-x',`${x.toFixed(2)}px`);core.style.setProperty('--core-y',`${y.toFixed(2)}px`);core.style.setProperty('--core-rx',`${rx.toFixed(2)}deg`);core.style.setProperty('--core-ry',`${ry.toFixed(2)}deg`);core.style.setProperty('--core-rz',`${rz.toFixed(2)}deg`);core.style.setProperty('--core-glow',`${g.toFixed(2)}px`);}
+ function enabled(){return !paused&&!reduce.matches&&!document.hidden&&visible;}
+ function tick(now){frame=0;if(!enabled()){last=0;return}const dt=last?Math.min(50,now-last):16;last=now;
+  const w=panel.clientWidth,h=panel.clientHeight,limitX=Math.min(82,w*.15),limitY=Math.min(60,h*.12);
+  if(now>=next){tx=(Math.random()*2-1)*limitX;ty=(Math.random()*2-1)*limitY;tr=(Math.random()*2-1)*16;next=now+650+Math.random()*1100;}
+  const px=pointer?pointer.x:0,py=pointer?pointer.y:0;
+  const aimX=clamp(tx*.75+px*limitX*.9,-limitX,limitX),aimY=clamp(ty*.75+py*limitY*.9,-limitY,limitY);
+  const a=1-Math.exp(-dt/(pointer?145:410));x+=(aimX-x)*a;y+=(aimY-y)*a;rx+=((-py*17)-rx)*a;ry+=((px*20)-ry)*a;rz+=(tr-rz)*a;g+=((pointer?20:0)-g)*a;paint();frame=requestAnimationFrame(tick);
+ }
+ function sync(){if(!enabled()){stop();if(reduce.matches){x=y=rx=ry=rz=g=0;paint()}return}if(!frame)frame=requestAnimationFrame(tick);}
+ panel.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||!enabled())return;const r=panel.getBoundingClientRect();pointer={x:clamp((e.clientX-r.left)/r.width*2-1,-1,1),y:clamp((e.clientY-r.top)/r.height*2-1,-1,1)}},{passive:true});
+ panel.addEventListener('pointerleave',()=>{pointer=null});panel.addEventListener('pointercancel',()=>{pointer=null});
+ byId('motion-toggle').addEventListener('click',()=>{pointer=null;sync()});
+ reduce.addEventListener('change',()=>{pointer=null;sync()});document.addEventListener('visibilitychange',()=>{pointer=null;sync()});
+ if('IntersectionObserver' in window){new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(!visible)pointer=null;sync()},{threshold:0}).observe(panel)}
+ sync();
+})();
