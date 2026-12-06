@@ -30,3 +30,6 @@ Earlier portrait and launch decisions are historical. The current source omits t
 | R-12 | Treat local preference adapter test as real reload | rejected | It does not prove hosted origin persistence | tests/check_mrg.py; T-39 |
 
 The initial HTTP navigation attempt was blocked by environment policy. The local harness was corrected to use the exact local sources inline. No independent hosted test or teacher approval is claimed.
+
+## Iteration 5 — student feedback and follow-up source review
+The student requested a dark-only interface and floating lines outside the core. Accepted: fixed original SVG backdrop, dark-only appearance and shared pause/reduced-motion controls. Verified with T-71, T-88 and T-96. The earlier theme-selection decisions and tests are historical. The user asked about commit counts: do not manufacture commits; group actual source and evidence changes in meaningful commits. Student review and current-host verification remain required.

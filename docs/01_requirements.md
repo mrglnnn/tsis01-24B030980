@@ -91,3 +91,6 @@ Student explicitly approved the black/silver concept, MRG identity, living backg
 | High | API simulation and fictional room validation | Implemented and local tests executed |
 | Medium | Skills, terminal, command palette, bento layout and workflow | Implemented and local tests executed |
 | High | Regression, source review and updated documentation | Local evidence available; hosted release and student approval pending |
+
+## Iteration 5 — dark-only and viewport-wide motion (6 December 2026)
+Student observed that the background appeared black and requested removal of light mode. FR-09/US-09/AC-09 and US-11/AC-11 supersede the previous theme-selection requirements; FR-17/AC-17 now explicitly cover a fixed viewport layer with measurable movement and pause. The previous iterations and tests are retained as historical evidence. Current source and local regression implemented; hosted check pending. No teacher approval claimed.

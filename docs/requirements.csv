@@ -29,17 +29,17 @@ US-07,US,FR-08,As a visitor I want useful fallback when JavaScript is unavailabl
 AC-07,AC,US-07,"Given scripts disabled, when the site opens, then an English fallback notice and contact link remain.",high,2
 US-08,US,NFR-05,As a reviewer I want the deployed site to use HTTPS and serve all assets.,high,2
 AC-08,AC,US-08,"Given the hosted HTTPS URL, when all languages and local resources are accessed, then the site loads without broken essential assets.",high,2
-FR-09,FR,,Switch light/dark theme and remember language and theme where storage is available.,medium,3
+FR-09,FR,,Use a permanent dark appearance; remember language where storage is available. Supersedes iteration 3 theme selector.,medium,5
 FR-10,FR,,Filter projects and expand localized case studies.,medium,3
 FR-11,FR,,"Read personalized education, skills and learning journal.",high,3
 NFR-07,NFR,,Gracefully handle unavailable browser storage.,high,3
 NFR-08,NFR,,Privacy and visual accessibility: omit personal portrait from current site; decorative SVG is hidden from assistive technology. Supersedes iteration 3 portrait requirement.,high,4
-US-09,US,FR-09,As a visitor I want to choose a comfortable theme.,medium,3
-AC-09,AC,US-09,"Given either theme, when I switch it, then state and labels update; the preference adapter stores and reads both settings when available.",medium,3
+US-09,US,FR-09,As a visitor I want a consistent dark interface with a remembered language.,medium,5
+AC-09,AC,US-09,"Given the page and an old light preference, when language changes, then dark appearance remains, no theme switch exists and the language adapter stores the selection.",medium,5
 US-10,US,FR-10,As a reviewer I want to find and expand relevant project cases.,medium,3
 AC-10,AC,US-10,"Given projects, when selecting filters and expanding a case, then matching cards and localized case text appear.",medium,3
-US-11,US,NFR-07,As a visitor I want language and theme controls to work even when storage is blocked.,high,3
-AC-11,AC,US-11,"Given storage throws, when changing language or theme, then controls still work.",high,3
+US-11,US,NFR-07,As a visitor I want language and motion controls to work even when storage is blocked.,high,5
+AC-11,AC,US-11,"Given storage throws, when changing language or pausing motion, then controls still work.",high,5
 FR-12,FR,,Use browser-only HTTP playground,high,4
 US-12,US,FR-12,As a visitor I want to inspect simulated HTTP responses.,high,4
 AC-12,AC,US-12,"Given method and endpoint, when Send is activated, then show 200 for valid GET, 404 unknown endpoint or 405 disallowed method.",high,4
@@ -55,7 +55,7 @@ AC-15,AC,US-15,"Given a predefined command, when selected, then show only its sa
 FR-16,FR,,Use searchable quick navigation,medium,4
 US-16,US,FR-16,As a visitor I want to reach a section quickly.,medium,4
 AC-16,AC,US-16,"Given the quick navigation dialog, when search, Escape, keyboard shortcut or result selection is used, then filtering, closing, focus and navigation work.",medium,4
-FR-17,FR,,Control decorative animation,high,4
+FR-17,FR,,"Control decorative animation, including viewport-wide floating silver ribbons.",high,5
 US-17,US,FR-17,As a visitor I want to avoid unwanted motion.,high,4
-AC-17,AC,US-17,"Given system reduced motion or the pause control, when enabled, then continuous motion stops without hiding content.",high,4
+AC-17,AC,US-17,"Given normal motion, ribbon transforms change over time; given reduced motion or pause, continuous motion stops without hiding content.",high,5
 NFR-09,NFR,,Respect reduced-motion preferences and allow pausing continuous animations; no external runtime assets.,high,4
